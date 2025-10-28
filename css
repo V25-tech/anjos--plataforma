@@ -1,0 +1,35 @@
+.logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+.hero {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+.hero img {
+  width: 100%;
+  height: auto;
+  filter: brightness(60%);
+}
+.hero-text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.btn {
+  background-color: #4d1c64;
+  color: rgb(238, 83, 186);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.impacto img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+}
