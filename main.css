@@ -1,0 +1,8 @@
+@media (max-width: 1200px) { /* desktop grande */ }
+@media (max-width: 992px)  { /* notebook */ }
+@media (max-width: 768px)  { /* tablet */ }
+@media (max-width: 576px)  { /* celular médio */ }
+@media (max-width: 400px)  { /* celular pequeno */ }
+body {
+  font-family: 'Poppins', sans-serif;
+}

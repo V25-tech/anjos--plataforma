@@ -1,0 +1,21 @@
+.card {
+  border: 1px solid var(--color-neutral-300);
+  padding: var(--space-3);
+  border-radius: 8px;
+}
+button {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--space-2);
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: var(--color-secondary);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

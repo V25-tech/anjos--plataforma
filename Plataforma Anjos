@@ -1,15 +1,25 @@
 anjos-plataforma/
-├── index.html
-├── projetos.html
-├── cadastro.html
-├── img/
-│   ├── logo-anjos.png
-│   ├── coracao-inspirador.jpg
-│   ├── equipe.jpg
-│   ├── projeto.jpg
-│   └── voluntariado.jpg
-│
-└── README.md
+ ├── index.html 
+ ├── projetos.html 
+ ├── cadastro.html
+ ├── css/ 
+ │ 
+ │   ├── variables.css
+ │   ├── layout.css
+ │    ├── components.css
+ │   └── main.css
+ └── style.css   
+ ├── js/ 
+ │ 
+ └── scripts.js
+ ├── img/ 
+ │ 
+ └── imagens do site 
+ ├── screenshots/ 
+ │ 
+ └── prints do site 
+ └── README.md
+
 # 🌟 Plataforma Anjos
 
 Site institucional para ONGs com foco em voluntariado, doações e transparência. Desenvolvido com HTML5, CSS3 e JavaScript.
