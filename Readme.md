@@ -84,7 +84,11 @@ anjos-plataforma/
  │   └── main.css
  └── style.css   
  ├── js/ 
- │ 
+│   ├── spa.js              
+│   ├── templates.js        
+│   ├── form-validation.js  
+│   └── main.js             
+ │
  └── scripts.js
  ├── img/ 
  │ 
@@ -93,6 +97,7 @@ anjos-plataforma/
  │ 
  └── prints do site 
  └── README.md
+
 
 
 ## 🎨 Sistema de Design
@@ -114,6 +119,14 @@ anjos-plataforma/
 - Cards, botões com estados, formulários estilizados
 - Modais, alerts, toasts, badges e tags
 
+🧩 Funcionalidades Interativas
+
+- Navegação SPA sem recarregamento de página
+- Sistema de templates com JavaScript
+- Validação de formulários com alertas visuais
+- Botões com estados (`hover`, `focus`, `disabled`)
+- Componentes visuais: cards, modais, badges e toasts
+
 ## 🚀 Acesso ao Projeto
 
 - 🔗 [Repositório GitHub](https://github.com/V25-tech/anjos--plataforma)
@@ -122,3 +135,5 @@ anjos-plataforma/
 ## 👩‍💻 Desenvolvido por
 
 Vanusa – 2025
+
+"Entrega III com JavaScript modular e SPA"
